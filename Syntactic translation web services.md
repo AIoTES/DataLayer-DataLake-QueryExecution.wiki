@@ -2,7 +2,7 @@ The query component of the Data Lake makes use of syntactic translation web serv
 
 * POST /translate: syntactic translation from the platform's format to the AIoTES JSON-LD format. 
     * Input: data in the platform's format.
-    * Output: AIoTES JSON-LD Observation message containing the input data in the payload.
+    * Output: AIoTES JSON-LD Observation message containing the input data in the payload graph.
 * POST /formatx: syntactic translation from the AIoTES JSON-LD format into the platform's specific format.
     *  Input: AIoTES JSON-LD Observation message containing data in the platform's ontology/datamodel.
     *  Output: data in the platform's format.
