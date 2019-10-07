@@ -32,7 +32,7 @@ The service registry prototype (JSON server) can be managed using a **REST API**
         "platformType": "string"
  }
 
-Attributes:
+
 * The attribute "type" indicates the type of web service:
     * "platform-historic": for platform historical data web services.
     * "independent-storage": for Independent Data Storage databases. IDS instances should be registered as many times as the number of existing databases in the instance (the id should be the database name in each case).
