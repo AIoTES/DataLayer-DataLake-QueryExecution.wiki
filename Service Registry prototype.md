@@ -1,8 +1,8 @@
-The service registry prototype (JSON server) the management of the web services using a **REST API**:
+The service registry prototype (JSON server) can be managed using a **REST API**:
 
 
 
-| Request | Column 2 |
+| Request | Description |
 | -------- | -------- |
 | GET /services     | Get registered web services   |
 | GET /services/{id}     | Get web service description   |
