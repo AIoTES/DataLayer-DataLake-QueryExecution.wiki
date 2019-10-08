@@ -44,7 +44,7 @@ The service registry prototype (JSON server) can be managed using a **REST API**
 
 **Platform description:**
 
-Platforms are described using the same format as in the SIL:
+Platforms are described using a similar format to the one used in the SIL:
 
  {
 		"id": "string",
