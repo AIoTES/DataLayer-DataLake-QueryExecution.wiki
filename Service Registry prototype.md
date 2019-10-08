@@ -37,9 +37,10 @@ The service registry prototype (JSON server) can be managed using a **REST API**
     * "platform-historic": for platform historical data web services.
     * "independent-storage": for Independent Data Storage databases. IDS instances should be registered as many times as the number of existing databases in the instance (the id should be the database name in each case).
     * "semantic-translator": for IPSM instances.
-    * "syntactic-translator": for syntactic translation web services. In this case, the attribute "platformType" indicates the platform type associated with the syntactic translator (the value must be the same as in the corresponding bridge). 
+    * "syntactic-translator": for syntactic translation web services. 
 * The attributes "DS" and "platform" correspond to the DS name and type of the platform associated with this web service (for example, universAAL), respectively, and can be used as input parameters in the queries.
 * The attribute "sources" contains the identifiers of the IoT platforms associated with a service. In the case of historical data web services, platform data is used to determine the syntactic and semantic translation of the retrieved data.
+* The attribute "platformType" is only used in the case of syntactic translation services and indicates the platform type associated with the syntactic translator. Its value is be the same as in the corresponding bridge.
 
 
 **Platform description:**
