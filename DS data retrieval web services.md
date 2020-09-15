@@ -15,8 +15,8 @@ The historical data web service of a DS would implement a method with the follow
     * *startDate*: start date for historical data retrieval, in format yyyy-MM-dd'T'HH:mm:ss.SSSZ
     * *endDate*: end date for historical data retrieval, in format yyyy-MM-dd'T'HH:mm:ss.SSSZ
     * *deviceId*: unique identifier of the device of interest in the platform.
-    * deviceType: device type identifier (defined by the DS).
+    * *deviceType*: device type identifier (defined by the DS).
 
 An example of a call to a web service is the following:
 
-http://[url_webservice]/api?deviceType=[value]&startDate=[date]&endDate=[date] 
+`http://[url_webservice]/api?deviceType=[value]&startDate=[date]&endDate=[date] `
