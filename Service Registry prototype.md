@@ -18,6 +18,7 @@ The service registry prototype (JSON server) can be managed using a **REST API**
 
 **Service description:**
 
+```
  {
         "id": "string",
         "type": "string",
@@ -31,6 +32,7 @@ The service registry prototype (JSON server) can be managed using a **REST API**
 		"platform": "string",
         "platformType": "string"
  }
+```
 
 
 * The attribute "type" indicates the type of web service:
@@ -47,6 +49,7 @@ The service registry prototype (JSON server) can be managed using a **REST API**
 
 Platforms are described using a similar format to the one used in the SIL:
 
+```
  {
 		"id": "string",
 		"platformType": "string",
@@ -62,6 +65,7 @@ Platforms are described using a similar format to the one used in the SIL:
 		"upstreamOutputAlignmentName": "string",
 		"upstreamOutputAlignmentVersion": "string"
  }
+```
 
 The attribute "platformType" defines the syntactic translation of the data. The Alignment attributes define the semantic translation of the data (only upstream alignments are used in historical data translation).
 
